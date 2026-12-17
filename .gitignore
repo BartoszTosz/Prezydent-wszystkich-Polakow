@@ -1,0 +1,8 @@
+# robocze podglądy (skrypty do zrzutów / screenshoty)
+_shot*.py
+_preview*.png
+_*.py
+
+# OS
+.DS_Store
+Thumbs.db

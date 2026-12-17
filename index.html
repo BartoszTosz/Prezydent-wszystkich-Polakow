@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prezydent wszystkich Polaków</title>
+<style>
+  :root{
+    --bg:#f4f1ea;--ink:#1c232b;--muted:#6b7380;--hair:#d8d2c6;--band:#cfc8ba;
+    --pis:#263778;--po:#f68f2d;--sld:#e2001a;--sol:#1c232b;--other:#9aa0a8;
+    --serif:Georgia,"Times New Roman","PT Serif",serif;
+    --sans:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}html,body{margin:0}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);
+    -webkit-font-smoothing:antialiased;display:flex;justify-content:center;padding:32px 20px}
+  .card{width:100%;max-width:780px}
+  .masthead{border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:40px;
+    display:flex;justify-content:flex-start;align-items:baseline;
+    font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+  .masthead .r{color:var(--muted)}
+  .kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  h1{font-family:var(--serif);font-weight:800;letter-spacing:-.01em;
+    font-size:40px;line-height:1.02;margin:7px 0 12px}
+  .lead{font-family:var(--serif);font-size:18px;line-height:1.5;margin:0 0 20px;color:#2a3038;
+    text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+  .lead b{font-weight:700}
+  .chartwrap{border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);
+    padding:16px 0 10px;margin-bottom:16px}
+  .chartwrap svg{width:100%;height:auto;display:block}
+  .legend{display:flex;gap:20px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);margin-top:8px}
+  .legend .it{display:flex;align-items:center;gap:7px}
+  .legend .dot{width:11px;height:11px;border-radius:50%;background:var(--ink);display:inline-block}
+  .legend .ring{width:11px;height:11px;border-radius:50%;border:1.6px solid var(--muted);display:inline-block}
+  .legend .sw{width:16px;height:10px;background:var(--band);opacity:.5;display:inline-block}
+  .body{font-size:15px;line-height:1.6;color:#2a3038;
+    text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+  .body p{margin:0 0 10px}
+  .foot{font-size:11px;color:var(--muted);line-height:1.55;margin-top:16px;
+    border-top:1px solid var(--hair);padding-top:9px}
+  .foot b{color:var(--ink);font-weight:600}
+  .foot a{color:#2a3038;text-decoration:underline;text-underline-offset:2px}
+</style>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="9dd283e2-b905-499d-ad25-3ec674ca3aa0" data-domains="bartosztosz.github.io"></script>
+</head>
+<body>
+<div class="card">
+  <div class="masthead"><span>WYBORY PREZYDENTA RP 1990-2025</span></div>
+
+  <h1>Prezydent wszystkich Polaków</h1>
+  <p class="lead">W 2025 roku Karola Nawrockiego dzieliło od Rafała Trzaskowskiego zaledwie
+    <b>1,78 punktu procentowego</b>, najmniejsza przewaga w historii. Wystarczyłoby, by
+    zdanie zmieniło <b>185 tys.</b> osób, a wynik by się odwrócił.</p>
+
+  <div class="chartwrap">
+    <svg id="chart" viewBox="0 0 780 400" role="img" aria-label="Wykres zbieżności wyników II tury"></svg>
+    <div class="legend">
+      <span class="it"><span class="dot"></span> Zwycięzca (kolor = obóz)</span>
+      <span class="it"><span class="sw"></span> Margines przewagi (pkt proc.)</span>
+    </div>
+  </div>
+
+  <div class="body">
+    <p>W 1990 roku Lech Wałęsa wygrał pierwsze bezpośrednie wybory prezydenckie z ogromną
+      przewagą, pokonując Stanisława Tymińskiego różnicą blisko 49 punktów procentowych,
+      największą w całej historii. Pięć lat później było już zupełnie inaczej: w 1995 roku
+      Aleksandra Kwaśniewskiego dzieliło od Wałęsy zaledwie 3,4 pp, w pierwszej
+      naprawdę wyrównanej dogrywce. W 2000 roku Kwaśniewski obronił urząd od razu
+      w pierwszej turze.</p>
+    <p>Po 2005 roku polityka ustabilizowała się wokół dwóch obozów, PiS i Platformy
+      Obywatelskiej. Przez kilka elekcji zwycięzcy wygrywali jeszcze względnie pewnie,
+      przewagą rzędu 6-8 pp. Potem jednak zaczęła się ona systematycznie kurczyć.</p>
+    <p>Od 2015 roku każda kolejna dogrywka była bardziej wyrównana od poprzedniej. Andrzej
+      Duda pokonał Bronisława Komorowskiego różnicą 3,1 pp, pięć lat później obronił
+      urząd nad Rafałem Trzaskowskim przewagą już tylko 2 pp, a w 2025 roku Karol
+      Nawrocki wygrał z tym samym rywalem różnicą zaledwie 1,8 pp, najmniejszą
+      w historii. To trzy najbardziej wyrównane dogrywki w dziejach bezpośrednich wyborów
+      prezydenckich.</p>
+    <p>A wszystko to przy rosnącej frekwencji. W 2025 roku do urn poszło najwięcej Polaków
+      w historii, padło blisko 21 milionów ważnych głosów, a o prezydenturze i tak
+      zdecydowało niespełna 2 pp. Dziś kraj dzieli się niemal dokładnie na pół.</p>
+  </div>
+
+  <div class="foot">
+    Margines = przewaga zwycięzcy nad resztą stawki (udział głosów ważnych). W roku
+    <b>2000</b> pokazana jest przewaga Kwaśniewskiego nad wszystkimi rywalami razem (7,79 pp).<br>
+    Dane: <a href="https://danewyborcze.kbw.gov.pl" target="_blank" rel="noopener"><b>Dane Wyborcze KBW</b> (danewyborcze.kbw.gov.pl)</a> &nbsp;|&nbsp; Autor: <b>Bartosz Ciołek</b>
+  </div>
+</div>
+
+<script>
+const css=k=>getComputedStyle(document.documentElement).getPropertyValue(k).trim();
+const PC={pis:css('--pis'),po:css('--po'),sld:css('--sld'),sol:css('--sol'),other:css('--other')};
+const fmtPL=n=>n.toFixed(2).replace(/0$/,'').replace('.',',');  // 1.78->"1,78", 48.50->"48,5"
+
+// przewaga zwycięzcy nad RESZTĄ STAWKI razem (udział głosów ważnych); kolor = obóz.
+// W II turze "reszta" = ten drugi kandydat; w 2000 (I tura) = wszyscy rywale razem (r1:true).
+const D=[
+  {year:1990,win:74.25,run:25.75,wname:"Wałęsa",   col:"sol"},
+  {year:1995,win:51.72,run:48.28,wname:"Kwaśniewski",col:"sld"},
+  {year:2000,m:7.79,wname:"Kwaśniewski",col:"sld",r1:true},
+  {year:2005,win:54.04,run:45.96,wname:"Kaczyński", col:"pis"},
+  {year:2010,win:53.01,run:46.99,wname:"Komorowski",col:"po"},
+  {year:2015,win:51.55,run:48.45,wname:"Duda",      col:"pis"},
+  {year:2020,win:51.03,run:48.97,wname:"Duda",      col:"pis"},
+  {year:2025,win:50.89,run:49.11,wname:"Nawrocki",  col:"pis"},
+];
+
+const W=780,H=400,L=46,R=26,T=56,B=46;
+const x0=1990,x1=2025, yLo=0,yHi=50;   // margines w pkt proc.
+const px=y=>L+(y-x0)/(x1-x0)*(W-L-R);
+const py=v=>(H-B)-(v-yLo)/(yHi-yLo)*(H-T-B);
+const marg=d=>d.m!=null?d.m:+(d.win-d.run).toFixed(2);
+
+const NS="http://www.w3.org/2000/svg";
+const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e;};
+const svg=document.getElementById("chart");
+
+// poziome linie siatki + skala po lewej
+[10,20,30,40].forEach(v=>{
+  svg.appendChild(el("line",{x1:L,x2:W-R,y1:py(v),y2:py(v),stroke:"#e7e1d5","stroke-width":1}));
+  const t=el("text",{x:L-9,y:py(v)+4,"text-anchor":"end","font-family":css('--sans'),"font-size":10,fill:"#bdb6a8"});
+  t.textContent=v; svg.appendChild(t);
+});
+// linia bazowa 0 = remis
+svg.appendChild(el("line",{x1:L,x2:W-R,y1:py(0),y2:py(0),stroke:"#9aa0a8","stroke-width":1.3}));
+const lab0=el("text",{x:L-9,y:py(0)+4,"text-anchor":"end","font-family":css('--sans'),"font-size":10.5,fill:"#6b7380","font-weight":700});
+lab0.textContent="0"; svg.appendChild(lab0);
+
+
+// pole pod linią marginesu (kurczy się do zera)
+let area=`M${px(D[0].year).toFixed(1)},${py(0).toFixed(1)}`;
+D.forEach(d=>area+=` L${px(d.year).toFixed(1)},${py(marg(d)).toFixed(1)}`);
+area+=` L${px(D[D.length-1].year).toFixed(1)},${py(0).toFixed(1)} Z`;
+svg.appendChild(el("path",{d:area,fill:css('--band'),opacity:.42}));
+
+// linia marginesu
+let line="M";D.forEach((d,i)=>line+=`${i?"L":""}${px(d.year).toFixed(1)},${py(marg(d)).toFixed(1)} `);
+svg.appendChild(el("path",{d:line,fill:"none",stroke:css('--ink'),"stroke-width":2.4}));
+
+// punkty (kolor obozu) + etykiety wartości
+D.forEach((d,i)=>{
+  const X=px(d.year),Y=py(marg(d));
+  svg.appendChild(el("circle",{cx:X,cy:Y,r:6,fill:PC[d.col],stroke:css('--bg'),"stroke-width":1.5}));
+  // pozycja etykiety wartości
+  const prev=D[i-1],next=D[i+1];
+  const trough=prev&&next&&marg(prev)>marg(d)&&marg(next)>marg(d);
+  const base={"font-family":css('--sans'),"font-size":12,"font-weight":700,fill:css('--ink')};
+  let pos;
+  if(i===D.length-1)  pos={x:X-10,y:Y-8,"text-anchor":"end"};     // 2025: nad-lewo
+  else if(trough)     pos={x:X,y:Y-15,"text-anchor":"start"};     // 1995: pierwsza cyfra równo z punktem
+  else                pos={x:X,y:Y-12,"text-anchor":"middle"};    // reszta (w tym 2000) NAD punktem, jak 8,08
+  const t=el("text",Object.assign({},base,pos));
+  t.textContent=fmtPL(marg(d)); svg.appendChild(t);
+  if(d.r1){  // I tura NAD etykietą 7,79: wyższa linia wodząca + I tura wyżej
+    svg.appendChild(el("line",{x1:X,y1:Y-26,x2:X,y2:Y-42,stroke:"#d8d2c6","stroke-width":1}));
+    const it=el("text",{x:X,y:Y-47,"text-anchor":"middle","font-family":css('--serif'),
+      "font-size":11,"font-style":"italic",fill:"#9aa0a8"});
+    it.textContent="I tura"; svg.appendChild(it);
+  }
+  const yr=el("text",{x:X,y:H-18,"text-anchor":"middle","font-family":css('--sans'),
+    "font-size":12,fill:"#6b7380","font-variant-numeric":"tabular-nums"});
+  yr.textContent=d.year; svg.appendChild(yr);
+});
+
+// kotwice narracji przy skrajnych punktach
+function wname(d){return d.wname+" ’"+String(d.year).slice(2);}
+// Walesa - PO PRAWEJ od punktu, bardzo subtelna linia pozioma
+(function(){
+  const d=D[0],X=px(d.year),Y=py(marg(d));
+  svg.appendChild(el("line",{x1:X+7,y1:Y,x2:X+26,y2:Y,stroke:"#d8d2c6","stroke-width":1}));
+  const t=el("text",{x:X+32,y:Y+4,"text-anchor":"start","font-family":css('--serif'),
+    "font-size":13,"font-style":"italic",fill:"#2a3038"});
+  t.textContent=wname(d); svg.appendChild(t);
+})();
+// Nawrocki - NAD punktem, prawa krawedz na rowni z punktem, linia wodzaca
+(function(){
+  const d=D[D.length-1],X=px(d.year),Y=py(marg(d));
+  const ly=Y-54;
+  svg.appendChild(el("line",{x1:X,y1:Y-9,x2:X,y2:ly+7,stroke:"#d8d2c6","stroke-width":1}));
+  const t=el("text",{x:X,y:ly,"text-anchor":"end","font-family":css('--serif'),
+    "font-size":13,"font-style":"italic",fill:"#2a3038"});
+  t.textContent=wname(d); svg.appendChild(t);
+})();
+
+</script>
+</body>
+</html>
